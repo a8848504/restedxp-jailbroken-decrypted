@@ -1,8 +1,11 @@
 ## Interface: 11509, 38002, 50504, 120007, 120105, 16001
 ## Title: RXP Decrypted Guides
+## Title-zhCN: RestedXP 无限服升级路线
+## Notes-zhCN: 联盟与部落简体中文任务、地下城和职业升级路线。
 ## Author: ImSp4rky
-## Version: 1.0.3
+## Version: 1.0.3-zhCN.1
 ## Notes: Decrypted Forever guides for RestedXP
 ## Dependencies: RXPGuides
 ## Group: RXPGuides
-Forever_Leveling_Guide_Both_Factions.lua [AllowLoadTextLocale enUS,deDE,esES,esMX,frFR,itIT,koKR,ptBR,ruRU,zhCN,zhTW]
+Forever_Leveling_Guide_Both_Factions.lua [AllowLoadTextLocale enUS,deDE,esES,esMX,frFR,itIT,koKR,ptBR,ruRU,zhTW]
+Forever_Leveling_Guide_Both_Factions_zhCN.lua [AllowLoadTextLocale zhCN]

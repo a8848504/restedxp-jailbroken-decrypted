@@ -1,6 +1,6 @@
 # Attribution and included material
 
-RXPGuides is credited to RestedXP. The complete release includes RXPGuides v4.11.36 without code changes and preserves the license notices shipped with that addon and its libraries.
+RXPGuides is credited to RestedXP. The complete release includes RXPGuides v4.11.41 without code changes and preserves the license notices shipped with that addon and its libraries.
 
 The license file supplied with RXPGuides is reproduced in [licenses/RestedXP.txt](licenses/RestedXP.txt). That file is the upstream Creative Commons Attribution NonCommercial ShareAlike 4.0 International text. It is included as supplied, without replacing the separate notices carried by bundled libraries.
 

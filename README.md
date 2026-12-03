@@ -1,120 +1,37 @@
-<p align="center">
-  <img src="docs/assets/logo.png" alt="RestedXP addon logo" width="112" height="112">
-</p>
+# RestedXP 无限服升级路线 · 简体中文
 
-<h1 align="center">RestedXP for WoW Forever</h1>
+面向《魔兽世界》国服无限服。这个社区汉化包收录联盟和部落的 198 篇升级、地下城和职业路线，搭配 RestedXP 自带的新手路线，可一路使用到 60 级。
 
-<p align="center">198 unencrypted guides. Both factions. No user ID or BattleTag activation.</p>
+| 下载 | 适用情况 |
+| --- | --- |
+| [完整安装包](https://github.com/a8848504/restedxp-jailbroken-decrypted/releases/latest/download/RestedXP-Forever-zhCN-Complete.zip) | 第一次安装。包含 RestedXP 主插件 v4.11.41 和中文路线插件 |
+| [只下载路线包](https://github.com/a8848504/restedxp-jailbroken-decrypted/releases/latest/download/RXPDecryptedGuides-zhCN.zip) | 已安装支持无限服的 RestedXP，或使用插件管理器维护主插件 |
 
-<p align="center">
-  <a href="https://github.com/ah682/restedxp-jailbroken-decrypted/releases/latest/download/RestedXP-Forever-Complete.zip"><strong>Download the complete addon</strong></a>
-  ·
-  <a href="https://github.com/ah682/restedxp-jailbroken-decrypted/releases/latest">All downloads</a>
-</p>
+## 安装和使用
 
-## Install
+1. 退出游戏，将下载的 ZIP 解压到 `World of Warcraft/_forever_/Interface/AddOns/`。
+2. 确认 `RXPGuides/RXPGuides.toc` 和 `RXPDecryptedGuides/RXPDecryptedGuides.toc` 都位于 `AddOns` 的下一层目录内。
+3. 在角色选择界面的「插件」中启用 RestedXP 主插件和「RestedXP 无限服升级路线」。
+4. 使用简体中文客户端进入游戏，打开 RestedXP 路线选择器。常规升级选所属阵营的无限服指南。地下城练级、地下城任务和法师 A 怪路线另列。游戏会按阵营、职业和等级筛选章节。
 
-1. Close World of Warcraft.
-2. Download [RestedXP Forever Complete](https://github.com/ah682/restedxp-jailbroken-decrypted/releases/latest/download/RestedXP-Forever-Complete.zip).
-3. Open your World of Warcraft folder, then `_forever_`, `Interface`, and `AddOns`.
-4. Extract **both** `RXPGuides` and `RXPDecryptedGuides` directly into `AddOns`.
-5. Start the game. On the character screen, open **AddOns** and enable **RestedXP Guides** and **RXP Decrypted Guides**.
-6. Enter the game and open the RestedXP guide selector. Choose **RestedXP Forever Guide (A)** for Alliance or **RestedXP Forever Guide (H)** for Horde.
+使用路线包更新时，只需替换 `RXPDecryptedGuides` 文件夹。主插件和路线包独立更新。
 
-The folders should look like this:
+## 汉化范围和用词
 
-```text
-World of Warcraft/
-  _forever_/
-    Interface/
-      AddOns/
-        RXPGuides/
-          RXPGuides.toc
-        RXPDecryptedGuides/
-          RXPDecryptedGuides.toc
-          Forever_Leveling_Guide_Both_Factions.lua
-```
+任务名按任务 ID 对应简体中文数据。NPC、物品、技能和地点对照无限服客户端数据、QuestieDB 的 Forever 简体中文表，以及 WoWeuCN 的无限服补充词条。例如，任务 96392 显示为「法森的守望」，指引中的 NPC 显示为「大地先知法森」。路线正文按实际操作区分怪物「刷新」、角色「复活」、猎人「驯服」和副本内「退队传送」等场景。[客户端数据](https://github.com/salty-max/wow-data) · [QuestieDB](https://github.com/Questie/QuestieDB/tree/e1850586952b2968cfe17bc2382eb7ece3cdb5af/l10n/Forever) · [WoWeuCN Plus](https://www.curseforge.com/wow/addons/woweucn-plus/files/9870470)
 
-Keep the two addon folders beside each other. Putting the companion inside `RXPGuides`, or putting an extra ZIP folder around both addons, prevents the game from finding it.
+本版对应上游 2026 年 11 月 12 日的第 24 版路线快照，国服接口版本为 16001。简体中文客户端加载中文路线，其余客户端沿用上游英文路线。汉化版还校正了湿地法师路线通往暮色森林下篇、部落尘泥沼泽通往剃刀高地的两个下一章目标。
 
-There is no user ID entry, account activation, paid login or text import required to load the included guides. Once both addons are enabled, select a route and play.
+## 验证
 
-### Already have RXPGuides?
+可使用 Python 3 和 Lua 5.1，在仓库根目录运行以下离线检查。
 
-Download the smaller [guide companion](https://github.com/ah682/restedxp-jailbroken-decrypted/releases/latest/download/RXPDecryptedGuides.zip) and extract `RXPDecryptedGuides` into `AddOns`. Keep your existing RXPGuides installation enabled. It must be a version with Forever support.
-
-Use the companion download if you already maintain RXPGuides through an addon manager. The complete bundle includes v4.11.36; copying it over a newer installation would replace that newer version.
-
-Use the release downloads linked above. GitHub's **Source code** archives contain the repository and are not the complete addon bundle.
-
-## What is included
-
-The companion contains **198 English guides** from one Forever export. It covers both factions, with leveling routes through level 60, dungeon routes, dungeon quests and class specific routes. The normal RXPGuides addon supplies the starter guides and the interface.
-
-**Complete download:** RXPGuides v4.11.36, the guide companion, installation instructions and the original addon license notices.
-
-**Companion download:** The guide data only. Normal RXPGuides is a required dependency.
-
-This snapshot was packaged on **12 November 2026**. The exported guide revision is **24**, and the tested Forever interface version is **16001**. English text is used on all 11 client locales listed in the companion manifest.
-
-## How it works
-
-At startup, the companion passes that text to `RXPGuides.RegisterGuide`. The normal RXPGuides addon handles the guide window, navigation, quest tracking and step progression. Its code does not need patching.
-
-The companion has no user ID check, BattleTag activation or paywall check at runtime. It contains the guide text directly and declares `RXPGuides` as its dependency, so the main addon loads first. The original account named export and personal game settings are not part of this repository or its release downloads.
-
-## Updates and compatibility
-
-**The main addon and the guide content are separate.** A normal RXPGuides update should leave the companion installed because each has its own folder. Compatibility still depends on RXPGuides continuing to support Forever and the same guide registration interface.
-
-**This is a snapshot.** Updating RXPGuides does not refresh the companion's guide text. If a future guide pack grows from 198 guides to 206, this companion still contains the original 198. Adding those eight guides requires a fresh export, another conversion and a new release here.
-
-Nothing in this package downloads new guide content automatically. This repository also does not promise a release for every upstream update.
-
-To update the companion, close the game and replace only the `RXPDecryptedGuides` folder with the one from a newer release. Keep a copy of the previous folder if you want an easy rollback.
-
-## Troubleshooting
-
-### The companion says its dependency is missing
-
-Enable **RestedXP Guides** as well as **RXP Decrypted Guides**. Confirm that `RXPGuides.toc` is directly inside `AddOns/RXPGuides/`.
-
-### Only starter guides appear
-
-Confirm that the companion is enabled and that `RXPDecryptedGuides.toc` is directly inside `AddOns/RXPDecryptedGuides/`. Restart the game after adding a new addon folder. Guides are filtered for your character, so a single character will not see all 198 entries.
-
-### I selected a dungeon route by mistake
-
-Choose the **RestedXP Forever Guide** group for the regular leveling route. **Dungeon Guide** and **Dungeon Quests** are separate groups.
-
-### I cannot find the settings
-
-Enter `/rxp` in chat to open the normal RestedXP settings.
-
-### I want to remove it
-
-Close the game and remove `AddOns/RXPDecryptedGuides/`. Your normal RXPGuides installation can stay in place.
-
-## Verification
-
-The packaged Lua file passes Lua 5.1 syntax checks. All 198 guides were registered through the installed RXPGuides v4.11.36 loader across all 11 listed locales with the account API made unavailable. The registered text matches the validated export, and both release archives are checked for file integrity.
-
-These are offline checks. Live gameplay, individual quest progression and future addon versions have not been verified.
-
-For the registration check, install Python 3 and Lua 5.1, then run this from the repository:
-
-```bash
+```sh
 python3 tests/verify.py "/path/to/Interface/AddOns/RXPGuides" lua5.1
 ```
 
-The check reads the supplied RXPGuides folder. It does not change the game installation and does not require an account export.
+检查逐行对照两套路线的坐标、任务参数、职业条件、物品和技能图标，再用 RestedXP 自带的 GuideLoader 注册各语言路线。另行核对主插件新手路线接入本包的章节。实际游戏中的导航、任务触发和完成判定仍需进游戏验证。
 
-The installable source is in `RXPDecryptedGuides/`. The complete bundle is attached to each release so the repository stays focused on the companion and its documentation.
+## 来源
 
-## Credits
-
-RXPGuides and the logo shown above are by **RestedXP**. The logo is the actual addon texture converted to PNG without changing its pixels. The base addon is bundled without code changes, with its license notices preserved.
-
-The guide conversion uses [imSp4rky's converter](https://gist.github.com/imSp4rky/17759ae4bd9a78fdc898c901c2436be1), version 1.0.3. The companion preserves the original guide text and authorship.
-
-This is an independent community package, not an official RestedXP release. See [NOTICE.md](NOTICE.md) for asset attribution and the included license information.
+中文路线基于 ah682 发布的社区路线快照。路线内容归原作者，RestedXP 主插件和图标归 RestedXP。完整包保留主插件及第三方库的许可文件。[上游仓库](https://github.com/ah682/restedxp-jailbroken-decrypted) · [上游安装说明](README.upstream.md) · [RestedXP 主插件 v4.11.41](https://github.com/RestedXP/RXPGuides/releases/tag/v4.11.41) · [署名与许可说明](NOTICE.md)
